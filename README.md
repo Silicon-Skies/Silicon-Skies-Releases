@@ -14,7 +14,9 @@ The installer fetches the launcher and game from GitHub Releases. It also downlo
 
 ## Updates
 
-The launcher checks on startup and every four hours for a signed release. In Settings you can check manually or turn automatic checks off. When you choose to install an update, close the game first. The launcher copies your progress, mods and settings into a new installation and keeps the previous folder available.
+The launcher checks on startup and every four hours for a signed release. In Settings you can check manually or turn automatic checks off. When you choose to install an update, close the game first. Launcher 1.3 and later update the existing game folder and restart automatically. Your saves, mods, settings, backups, AI models and shortcuts stay in place.
+
+**Moving from Launcher 1.2 or earlier?** Close the game and launcher. Run the new downloader once, check **Current game folder**, and click **Update in place**. Use **Change** to select the folder containing Silicon Skies Launcher.exe if needed. The update button inside older launchers still creates a separate copy.
 
 Use **Saved studios** to back up your progress. Keep your personal saves and chat private. Share only the downloader with friends.
 
